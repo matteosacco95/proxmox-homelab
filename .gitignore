@@ -1,0 +1,18 @@
+# Secrets
+*.env
+.env*
+*.key
+*.pem
+secrets/
+*.age
+*.vault
+
+# Backups and exports
+*.vma*
+*.tar.zst
+*.bak
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
